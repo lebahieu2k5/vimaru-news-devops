@@ -1,0 +1,26 @@
+# Dependencies đã cài bằng npm
+node_modules/
+
+# Kết quả build và kiểm thử
+dist/
+coverage/
+
+# Nhật ký chạy ứng dụng
+*.log
+
+# Cấu hình local có thể chứa mật khẩu và JWT_SECRET
+.env
+.env.*
+!.env.example
+
+# Tệp do hệ điều hành tạo
+.DS_Store
+Thumbs.db
+
+# Tài liệu lời giải nội bộ
+/docs/loi-giai.pdf
+/docs/loi-giai.tex
+
+# Báo cáo cá nhân và tệp tạm của Word
+*.docx
+~$*
